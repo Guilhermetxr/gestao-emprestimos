@@ -1,0 +1,9 @@
+{
+  "name": "gestao-emprestimos",
+  "private": true,
+  "description": "Gestão de empréstimos a juros: clientes, parcelas, pagamentos e métricas (HTML/CSS/JS + Firebase).",
+  "scripts": {
+    "dev": "firebase emulators:start --project demo-agiota --export-on-exit ./.emulator-data $([ -f .emulator-data/firebase-export-metadata.json ] && echo --import ./.emulator-data)",
+    "deploy": "firebase deploy --only hosting,firestore"
+  }
+}

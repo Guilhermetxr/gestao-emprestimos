@@ -1,0 +1,4 @@
+.emulator-data/
+*-debug.log
+.firebase/
+node_modules/
