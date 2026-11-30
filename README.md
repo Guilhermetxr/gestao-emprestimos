@@ -2,7 +2,7 @@
 
 Sistema para controlar empréstimos a juros: clientes, parcelas, pagamentos (total ou parcial) e métricas do mês, no geral e por cliente.
 
-HTML/CSS/JS puro + Firebase (Auth com e-mail e senha + Firestore), sem build. Projeto Firebase: `agiota-5aa03`, na conta entropydg@gmail.com.
+HTML/CSS/JS puro + Firebase (Auth com e-mail e senha + Firestore), sem build.
 
 ## Como usar
 
